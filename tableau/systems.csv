@@ -1,0 +1,20 @@
+health_system,system_order,grade,grade_order,grade_color,hospitals,system_total
+Cedars-Sinai,1,Discoverable,1,#257de0,2,2
+Dignity Health (CommonSpirit),2,Discoverable,1,#257de0,4,4
+MemorialCare,3,Discoverable,1,#257de0,2,2
+Providence,4,Discoverable,1,#257de0,6,6
+UCLA Health,5,Discoverable,1,#257de0,3,3
+AHMC Healthcare,6,Discoverable,1,#257de0,3,5
+AHMC Healthcare,6,Partial,2,#f2a600,2,5
+Keck Medicine of USC,7,Discoverable,1,#257de0,1,4
+Keck Medicine of USC,7,Partial,2,#f2a600,3,4
+Adventist Health,8,Partial,2,#f2a600,2,3
+Adventist Health,8,Not discoverable,3,#ec4647,1,3
+Kaiser Permanente,9,Partial,2,#f2a600,7,7
+LA County public hospitals,10,Partial,2,#f2a600,4,4
+PIH Health,11,Blocked by site,4,#8a8a8a,3,3
+Prime Healthcare,12,Blocked by site,4,#8a8a8a,2,2
+Independent,13,Discoverable,1,#257de0,3,12
+Independent,13,Partial,2,#f2a600,5,12
+Independent,13,Not discoverable,3,#ec4647,1,12
+Independent,13,Blocked by site,4,#8a8a8a,3,12

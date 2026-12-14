@@ -6,6 +6,8 @@ Checked on **2026-12-14**, after the CMS enforcement date of April 1, 2026. This
 
 **Dashboard:** `docs/index.html` (static, opens in any browser).
 
+**Tableau:** `tableau/hpt-la.twbx`, a packaged workbook with the same four charts on one dashboard, plus the tidy CSV files behind it in `tableau/`. The workbook is generated from code (`tools/build_tableau.py`), not saved from Tableau, so open it in Tableau Public and save it once before relying on it.
+
 ## Findings
 
 Scope: 75 LA County hospitals from CMS Hospital General Information, leaving out psychiatric and VA hospitals. 57 had a website that could be verified, and 49 of those let the check run.
@@ -73,6 +75,7 @@ pip install -r requirements.txt
 make test        # 31 unit tests, no network
 make score       # grade the saved captures -> data/runs/compliance_2026-12-14.json
 make dashboard   # rebuild docs/index.html
+make tableau     # rebuild tableau/*.csv and tableau/hpt-la.twbx
 make live        # fetch every verified site now (expect some sites to block scripts)
 ```
 
@@ -86,6 +89,7 @@ tools/                 config, capture and dashboard builders
 config/hospitals.yml   scope, verified domains, evidence, name overrides
 data/                  CMS extract, raw captures, run output
 docs/index.html        dashboard
+tableau/               CSV extracts and the Tableau workbook
 ```
 
 ## Limits

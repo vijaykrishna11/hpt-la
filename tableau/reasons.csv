@@ -1,0 +1,5 @@
+reason,reason_order,hospitals
+Price file name breaks the CMS naming rule,1,18
+Vendor link with no file name or format,2,5
+Missing from its health system's file,3,1
+No cms-hpt.txt file at all,4,1

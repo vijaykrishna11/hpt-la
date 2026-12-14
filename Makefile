@@ -1,7 +1,7 @@
 CAPTURES ?= data/captures/2026-12-14
 RUN ?= data/runs/compliance_2026-12-14.json
 
-.PHONY: test score live dashboard all
+.PHONY: test score live dashboard tableau all
 
 test:
 	python -m pytest -q
@@ -15,4 +15,8 @@ live:         ## fetch every verified domain now (many sites block scripts)
 dashboard:
 	python tools/build_dashboard.py $(RUN)
 
-all: test score dashboard
+tableau:      ## CSV extracts and a packaged Tableau workbook in tableau/
+	python tools/export_tableau.py $(RUN)
+	python tools/build_tableau.py
+
+all: test score dashboard tableau

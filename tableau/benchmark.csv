@@ -1,0 +1,4 @@
+group,group_order,passed,total,share,comparable_to_la,note
+"LA County, checked hospitals (this project)",1,24,49,0.4898,yes,2026-12-14. Blocked sites left out. Leans toward large systems.
+"US, hospitals Gigasheet could check (derived)",2,1595,3357,0.4751,roughly,"Aug 2026. Unmatched and blocked hospitals removed; derived here, not published."
+"US, all hospitals (Gigasheet, published)",3,1595,5419,0.2943,no,Aug 2026. Counts unmatched and blocked hospitals as failing.

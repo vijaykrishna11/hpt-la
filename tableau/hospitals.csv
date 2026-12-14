@@ -1,0 +1,58 @@
+ccn,hospital,city,health_system,domain,grade,grade_order,grade_color,evaluated,is_discoverable,txt_present,txt_parses,filename_conforms,format_machine_readable,why,price_file_format,locations_in_file,hospital_count,run_date
+050040,LAC/Olive View-UCLA Medical Center,Sylmar,LA County public hospitals,dhs.lacounty.gov,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,4,1,2026-12-14
+050056,Antelope Valley Hospital,Lancaster,Independent,www.avmc.org,Partial,2,#f2a600,1,0,1,1,0,0,Vendor link with no file name or format,Other or none,1,1,2026-12-14
+050058,Glendale Mem Hospital & Hlth Center,Glendale,Dignity Health (CommonSpirit),www.commonspirit.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,4,1,2026-12-14
+050063,Hollywood Presbyterian Medical Center,Los Angeles,Independent,www.hollywoodpresbyterian.com,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,1,1,2026-12-14
+050078,Providence Little Co Of Mary Med Ctr San Pedro,San Pedro,Providence,www.providence.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,7,1,2026-12-14
+050103,Adventist Health White Memorial,Los Angeles,Adventist Health,www.adventisthealth.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,Other or none,2,1,2026-12-14
+050104,Saint Francis Medical Center,Lynwood,Prime Healthcare,stfrancismedicalcenter.com,Blocked by site,4,#8a8a8a,0,0,,,,,Site blocked automated access,,,1,2026-12-14
+050112,Santa Monica - UCLA Med Ctr & Orthopaedic Hospital,Santa Monica,UCLA Health,www.uclahealth.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,4,1,2026-12-14
+050116,Northridge Hospital Medical Center,Northridge,Dignity Health (CommonSpirit),www.commonspirit.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,4,1,2026-12-14
+050124,USC Verdugo Hills Hospital,Glendale,Keck Medicine of USC,www.keckmedicine.org,Partial,2,#f2a600,1,0,1,1,0,0,Vendor link with no file name or format,Other or none,4,1,2026-12-14
+050126,Valley Presbyterian Hospital,Van Nuys,Independent,www.valleypres.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,CSV,1,1,2026-12-14
+050132,San Gabriel Valley Medical Center,San Gabriel,AHMC Healthcare,www.ahmchealth.com,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,9,1,2026-12-14
+050137,Kaiser Foundation Hospital - Panorama City,Panorama City,Kaiser Permanente,healthy.kaiserpermanente.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,7,1,2026-12-14
+050138,Kaiser Foundation Hospital - Los Angeles,Los Angeles,Kaiser Permanente,healthy.kaiserpermanente.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,7,1,2026-12-14
+050139,Kaiser Foundation Hospital - Downey,Downey,Kaiser Permanente,healthy.kaiserpermanente.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,7,1,2026-12-14
+050149,California Hospital Medical Center LA,Los Angeles,Dignity Health (CommonSpirit),www.commonspirit.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,4,1,2026-12-14
+050169,PIH Health Hospital-Whittier,Whittier,PIH Health,www.pihhealth.org,Blocked by site,4,#8a8a8a,0,0,,,,,Site blocked automated access,,,1,2026-12-14
+050191,St Mary Medical Center,Long Beach,Dignity Health (CommonSpirit),www.commonspirit.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,4,1,2026-12-14
+050231,Pomona Valley Hospital Medical Center,Pomona,Independent,www.pvhmc.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,1,1,2026-12-14
+050235,Providence Saint Joseph Medical Ctr,Burbank,Providence,www.providence.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,7,1,2026-12-14
+050238,USC Arcadia Hospital,Arcadia,Keck Medicine of USC,www.keckmedicine.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,CSV,4,1,2026-12-14
+050239,Glendale Adventist Medical Center,Glendale,Adventist Health,www.adventisthealth.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,Other or none,2,1,2026-12-14
+050262,Ronald Reagan UCLA Medical Center,Los Angeles,UCLA Health,www.uclahealth.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,4,1,2026-12-14
+050278,Providence Holy Cross Medical Center,Mission Hills,Providence,www.providence.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,7,1,2026-12-14
+050290,Saint John's Health Center,Santa Monica,Providence,www.providence.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,7,1,2026-12-14
+050350,Adventist Health White Memorial Montebello,Montebello,Adventist Health,www.adventisthealth.org,Not discoverable,3,#ec4647,1,0,1,0,0,0,Missing from its health system's file,,2,1,2026-12-14
+050351,Torrance Memorial Medical Center,Torrance,Independent,www.torrancememorial.org,Blocked by site,4,#8a8a8a,0,0,,,,,Site blocked automated access,,,1,2026-12-14
+050353,Providence Little Company Of Mary Med Ctr Torrance,Torrance,Providence,www.providence.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,7,1,2026-12-14
+050373,Los Angeles General Medical Center,Los Angeles,LA County public hospitals,dhs.lacounty.gov,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,4,1,2026-12-14
+050376,LAC/Harbor-UCLA Med Center,Torrance,LA County public hospitals,dhs.lacounty.gov,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,4,1,2026-12-14
+050393,PIH Health Downey Hospital,Downey,PIH Health,www.pihhealth.org,Blocked by site,4,#8a8a8a,0,0,,,,,Site blocked automated access,,,1,2026-12-14
+050411,Kaiser Foundation Hospital - South Bay,Harbor City,Kaiser Permanente,healthy.kaiserpermanente.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,7,1,2026-12-14
+050438,Huntington Hospital,Pasadena,Independent,www.huntingtonhealth.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,CSV,1,1,2026-12-14
+050471,PIH Health Good Samaritan Hospital,Los Angeles,PIH Health,www.pihhealth.org,Blocked by site,4,#8a8a8a,0,0,,,,,Site blocked automated access,,,1,2026-12-14
+050481,UCLA West Valley Medical Center,West Hills,UCLA Health,www.uclahealth.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,4,1,2026-12-14
+050485,Memorialcare Long Beach Medical Center,Long Beach,MemorialCare,www.memorialcare.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,4,1,2026-12-14
+050561,Kaiser Foundation Hospital - West LA,Los Angeles,Kaiser Permanente,healthy.kaiserpermanente.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,7,1,2026-12-14
+050624,Henry Mayo Newhall Hospital,Valencia,Independent,www.henrymayo.com,Blocked by site,4,#8a8a8a,0,0,,,,,Site blocked automated access,,,1,2026-12-14
+050625,Cedars-Sinai Medical Center,Los Angeles,Cedars-Sinai,www.cedars-sinai.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,2,1,2026-12-14
+050660,USC Kenneth Norris Jr Cancer Hospital,Los Angeles,Keck Medicine of USC,www.keckmedicine.org,Partial,2,#f2a600,1,0,1,1,0,0,Vendor link with no file name or format,Other or none,4,1,2026-12-14
+050677,Kaiser Foundation Hospital - Woodland Hills,Woodland Hills,Kaiser Permanente,healthy.kaiserpermanente.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,7,1,2026-12-14
+050696,Keck Hospital Of USC,Los Angeles,Keck Medicine of USC,www.keckmedicine.org,Partial,2,#f2a600,1,0,1,1,0,0,Vendor link with no file name or format,Other or none,4,1,2026-12-14
+050717,LAC/Rancho Los Amigos National Rehabilitation Ctr,Downey,LA County public hospitals,dhs.lacounty.gov,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,4,1,2026-12-14
+050723,Kaiser Foundation Hospital - Baldwin Park,Baldwin Park,Kaiser Permanente,healthy.kaiserpermanente.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,7,1,2026-12-14
+050735,Whittier Hospital Medical Center,Whittier,AHMC Healthcare,www.ahmchealth.com,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,CSV,9,1,2026-12-14
+050736,Monterey Park Hospital,Monterey Park,AHMC Healthcare,www.ahmchealth.com,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,CSV,9,1,2026-12-14
+050737,Garfield Medical Center,Monterey Park,AHMC Healthcare,www.ahmchealth.com,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,CSV,9,1,2026-12-14
+050738,Greater El Monte Community Hospital,South El Monte,AHMC Healthcare,www.ahmchealth.com,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,CSV,9,1,2026-12-14
+050739,Centinela Hospital Medical Center,Inglewood,Prime Healthcare,centinelamed.com,Blocked by site,4,#8a8a8a,0,0,,,,,Site blocked automated access,,,1,2026-12-14
+050740,Cedar-Sinai Marina Del Rey Hospital,Marina Del Rey,Cedars-Sinai,www.cedars-sinai.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,2,1,2026-12-14
+050761,Providence Cedars Sinai Tarzana Medical Center,Tarzana,Providence,www.providence.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,7,1,2026-12-14
+050776,College Medical Center,Long Beach,Independent,collegemedicalcenter.com,Partial,2,#f2a600,1,0,1,1,0,0,Vendor link with no file name or format,Other or none,3,1,2026-12-14
+050779,"Martin Luther King, Jr. Community Hospital",Los Angeles,Independent,www.mlkch.org,Not discoverable,3,#ec4647,1,0,0,0,0,0,No cms-hpt.txt file at all,,,1,2026-12-14
+050782,Casa Colina Hospital,Pomona,Independent,www.casacolina.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,Other or none,1,1,2026-12-14
+051307,Catalina Island Medical Center,Avalon,Independent,catalinaislandhealth.org,Partial,2,#f2a600,1,0,1,1,0,1,Price file name breaks the CMS naming rule,Other or none,1,1,2026-12-14
+053302,Children's Hosp Of Los Angeles,Los Angeles,Independent,www.chla.org,Blocked by site,4,#8a8a8a,0,0,,,,,Site blocked automated access,,,1,2026-12-14
+053309,Memorial Care Miller Children's & Women's Hosp Lb,Long Beach,MemorialCare,www.memorialcare.org,Discoverable,1,#257de0,1,1,1,1,1,1,All four checks pass,JSON,4,1,2026-12-14

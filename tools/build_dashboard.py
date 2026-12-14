@@ -8,7 +8,11 @@ or beside its mark or in the table, so the hover tooltip only adds detail.
 import html
 import json
 import sys
+from pathlib import Path
 from collections import Counter, defaultdict
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from hpt_la.labels import GS_ALL, GS_EVAL, SYSTEM, reason_label  # noqa: E402
 
 run = json.load(open(sys.argv[1]))
 s, rows = run["summary"], run["hospitals"]
@@ -19,35 +23,6 @@ GRADES = [("discoverable", "Discoverable"), ("partial", "Partial"),
           ("not_discoverable", "Not discoverable"), ("indeterminate", "Blocked by site")]
 LABEL = dict(GRADES)
 CLS = {"discoverable": "g-disc", "partial": "g-part", "not_discoverable": "g-not", "indeterminate": "g-ind"}
-
-# Gigasheet, Aug 24 2026: 1,595 valid root files of 5,419 hospitals (29.4%).
-# About 1,005 had no confident domain match and about 19.5% were blocked.
-GS_ALL = 1595 / 5419
-GS_EVAL = 1595 / (5419 - 1005 - round(0.195 * 5419))
-
-SYSTEM = {
-    "www.uclahealth.org": "UCLA Health", "healthy.kaiserpermanente.org": "Kaiser Permanente",
-    "www.providence.org": "Providence", "www.cedars-sinai.org": "Cedars-Sinai",
-    "www.keckmedicine.org": "Keck Medicine of USC", "dhs.lacounty.gov": "LA County public hospitals",
-    "www.pihhealth.org": "PIH Health", "www.adventisthealth.org": "Adventist Health",
-    "www.memorialcare.org": "MemorialCare", "www.commonspirit.org": "Dignity Health (CommonSpirit)",
-    "www.ahmchealth.com": "AHMC Healthcare", "stfrancismedicalcenter.com": "Prime Healthcare",
-    "centinelamed.com": "Prime Healthcare",
-}
-
-# Reasons in plain words, for the "why" chart.
-REASON = {
-    "MRF filename does not follow <ein>_<name>_standardcharges.<ext>": "Price file name breaks the CMS naming rule",
-    "MRF filename off-convention and format not JSON/CSV/XML": "Vendor link with no file name or format",
-    "HTTP 404 at both paths": "No cms-hpt.txt file at all",
-}
-
-
-def reason_label(r):
-    if r.startswith("not listed"):
-        return "Missing from its health system's file"
-    return REASON.get(r, r)
-
 
 def tip(*lines):
     return esc(" | ".join(lines), quote=True)

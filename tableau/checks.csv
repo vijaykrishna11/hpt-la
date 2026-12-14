@@ -1,0 +1,5 @@
+check,check_order,passed,checked
+1. cms-hpt.txt file is there,1,48,49
+2. File reads as CMS key: value lines,2,47,49
+3. Price file follows the CMS naming rule,3,24,49
+"4. Price file is JSON, CSV or XML",4,42,49
