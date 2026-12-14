@@ -1,0 +1,58 @@
+Hospital,City,Health System,Grade,Grade Order,Why It Misses,Reason,Website,Hospitals
+LAC/Olive View-UCLA Medical Center,Sylmar,LA County public hospitals,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,dhs.lacounty.gov,1
+Antelope Valley Hospital,Lancaster,Independent,Partial,2,"Vendor link, no file name",Vendor link with no file name or format,www.avmc.org,1
+Glendale Mem Hospital & Hlth Center,Glendale,Dignity Health (CommonSpirit),Discoverable,1,,All four checks pass,www.commonspirit.org,1
+Hollywood Presbyterian Medical Center,Los Angeles,Independent,Discoverable,1,,All four checks pass,www.hollywoodpresbyterian.com,1
+Providence Little Co Of Mary Med Ctr San Pedro,San Pedro,Providence,Discoverable,1,,All four checks pass,www.providence.org,1
+Adventist Health White Memorial,Los Angeles,Adventist Health,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,www.adventisthealth.org,1
+Saint Francis Medical Center,Lynwood,Prime Healthcare,Blocked by site,4,,Site blocked automated access,stfrancismedicalcenter.com,1
+Santa Monica - UCLA Med Ctr & Orthopaedic Hospital,Santa Monica,UCLA Health,Discoverable,1,,All four checks pass,www.uclahealth.org,1
+Northridge Hospital Medical Center,Northridge,Dignity Health (CommonSpirit),Discoverable,1,,All four checks pass,www.commonspirit.org,1
+USC Verdugo Hills Hospital,Glendale,Keck Medicine of USC,Partial,2,"Vendor link, no file name",Vendor link with no file name or format,www.keckmedicine.org,1
+Valley Presbyterian Hospital,Van Nuys,Independent,Discoverable,1,,All four checks pass,www.valleypres.org,1
+San Gabriel Valley Medical Center,San Gabriel,AHMC Healthcare,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,www.ahmchealth.com,1
+Kaiser Foundation Hospital - Panorama City,Panorama City,Kaiser Permanente,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,healthy.kaiserpermanente.org,1
+Kaiser Foundation Hospital - Los Angeles,Los Angeles,Kaiser Permanente,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,healthy.kaiserpermanente.org,1
+Kaiser Foundation Hospital - Downey,Downey,Kaiser Permanente,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,healthy.kaiserpermanente.org,1
+California Hospital Medical Center LA,Los Angeles,Dignity Health (CommonSpirit),Discoverable,1,,All four checks pass,www.commonspirit.org,1
+PIH Health Hospital-Whittier,Whittier,PIH Health,Blocked by site,4,,Site blocked automated access,www.pihhealth.org,1
+St Mary Medical Center,Long Beach,Dignity Health (CommonSpirit),Discoverable,1,,All four checks pass,www.commonspirit.org,1
+Pomona Valley Hospital Medical Center,Pomona,Independent,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,www.pvhmc.org,1
+Providence Saint Joseph Medical Ctr,Burbank,Providence,Discoverable,1,,All four checks pass,www.providence.org,1
+USC Arcadia Hospital,Arcadia,Keck Medicine of USC,Discoverable,1,,All four checks pass,www.keckmedicine.org,1
+Glendale Adventist Medical Center,Glendale,Adventist Health,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,www.adventisthealth.org,1
+Ronald Reagan UCLA Medical Center,Los Angeles,UCLA Health,Discoverable,1,,All four checks pass,www.uclahealth.org,1
+Providence Holy Cross Medical Center,Mission Hills,Providence,Discoverable,1,,All four checks pass,www.providence.org,1
+Saint John's Health Center,Santa Monica,Providence,Discoverable,1,,All four checks pass,www.providence.org,1
+Adventist Health White Memorial Montebello,Montebello,Adventist Health,Not discoverable,3,Missing from system's file,Missing from its health system's file,www.adventisthealth.org,1
+Torrance Memorial Medical Center,Torrance,Independent,Blocked by site,4,,Site blocked automated access,www.torrancememorial.org,1
+Providence Little Company Of Mary Med Ctr Torrance,Torrance,Providence,Discoverable,1,,All four checks pass,www.providence.org,1
+Los Angeles General Medical Center,Los Angeles,LA County public hospitals,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,dhs.lacounty.gov,1
+LAC/Harbor-UCLA Med Center,Torrance,LA County public hospitals,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,dhs.lacounty.gov,1
+PIH Health Downey Hospital,Downey,PIH Health,Blocked by site,4,,Site blocked automated access,www.pihhealth.org,1
+Kaiser Foundation Hospital - South Bay,Harbor City,Kaiser Permanente,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,healthy.kaiserpermanente.org,1
+Huntington Hospital,Pasadena,Independent,Discoverable,1,,All four checks pass,www.huntingtonhealth.org,1
+PIH Health Good Samaritan Hospital,Los Angeles,PIH Health,Blocked by site,4,,Site blocked automated access,www.pihhealth.org,1
+UCLA West Valley Medical Center,West Hills,UCLA Health,Discoverable,1,,All four checks pass,www.uclahealth.org,1
+Memorialcare Long Beach Medical Center,Long Beach,MemorialCare,Discoverable,1,,All four checks pass,www.memorialcare.org,1
+Kaiser Foundation Hospital - West LA,Los Angeles,Kaiser Permanente,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,healthy.kaiserpermanente.org,1
+Henry Mayo Newhall Hospital,Valencia,Independent,Blocked by site,4,,Site blocked automated access,www.henrymayo.com,1
+Cedars-Sinai Medical Center,Los Angeles,Cedars-Sinai,Discoverable,1,,All four checks pass,www.cedars-sinai.org,1
+USC Kenneth Norris Jr Cancer Hospital,Los Angeles,Keck Medicine of USC,Partial,2,"Vendor link, no file name",Vendor link with no file name or format,www.keckmedicine.org,1
+Kaiser Foundation Hospital - Woodland Hills,Woodland Hills,Kaiser Permanente,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,healthy.kaiserpermanente.org,1
+Keck Hospital Of USC,Los Angeles,Keck Medicine of USC,Partial,2,"Vendor link, no file name",Vendor link with no file name or format,www.keckmedicine.org,1
+LAC/Rancho Los Amigos National Rehabilitation Ctr,Downey,LA County public hospitals,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,dhs.lacounty.gov,1
+Kaiser Foundation Hospital - Baldwin Park,Baldwin Park,Kaiser Permanente,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,healthy.kaiserpermanente.org,1
+Whittier Hospital Medical Center,Whittier,AHMC Healthcare,Discoverable,1,,All four checks pass,www.ahmchealth.com,1
+Monterey Park Hospital,Monterey Park,AHMC Healthcare,Discoverable,1,,All four checks pass,www.ahmchealth.com,1
+Garfield Medical Center,Monterey Park,AHMC Healthcare,Discoverable,1,,All four checks pass,www.ahmchealth.com,1
+Greater El Monte Community Hospital,South El Monte,AHMC Healthcare,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,www.ahmchealth.com,1
+Centinela Hospital Medical Center,Inglewood,Prime Healthcare,Blocked by site,4,,Site blocked automated access,centinelamed.com,1
+Cedar-Sinai Marina Del Rey Hospital,Marina Del Rey,Cedars-Sinai,Discoverable,1,,All four checks pass,www.cedars-sinai.org,1
+Providence Cedars Sinai Tarzana Medical Center,Tarzana,Providence,Discoverable,1,,All four checks pass,www.providence.org,1
+College Medical Center,Long Beach,Independent,Partial,2,"Vendor link, no file name",Vendor link with no file name or format,collegemedicalcenter.com,1
+"Martin Luther King, Jr. Community Hospital",Los Angeles,Independent,Not discoverable,3,No cms-hpt.txt file at all,No cms-hpt.txt file at all,www.mlkch.org,1
+Casa Colina Hospital,Pomona,Independent,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,www.casacolina.org,1
+Catalina Island Medical Center,Avalon,Independent,Partial,2,File name breaks CMS rule,Price file name breaks the CMS naming rule,catalinaislandhealth.org,1
+Children's Hosp Of Los Angeles,Los Angeles,Independent,Blocked by site,4,,Site blocked automated access,www.chla.org,1
+Memorial Care Miller Children's & Women's Hosp Lb,Long Beach,MemorialCare,Discoverable,1,,All four checks pass,www.memorialcare.org,1
