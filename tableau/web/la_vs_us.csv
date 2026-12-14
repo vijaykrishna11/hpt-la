@@ -1,4 +1,4 @@
 Group,Group Order,Passed,Total,Share,Note
-LA County (this project),1,24,49,0.4898,2026-12-14. Blocked sites left out. Leans toward large systems.
-"US, comparable (derived)",2,1595,3357,0.4751,"Aug 2026. Unmatched and blocked hospitals removed; derived here, not published."
-"US, all (as published)",3,1595,5419,0.2943,Aug 2026. Counts unmatched and blocked hospitals as failing.
+LA: pass all 4 checks,1,24,49,0.4898,2026-12-14. Blocked sites left out. Leans toward large systems.
+"US: file found, adjusted",2,1595,3357,0.4751,"Aug 2026. Unmatched and blocked hospitals removed; derived here, not published."
+"US: file found, published",3,1595,5419,0.2943,Aug 2026. Counts unmatched and blocked hospitals as failing.

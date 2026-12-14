@@ -18,6 +18,8 @@ Snapshot taken on **December 14, 2026**. It shows where things stand since enfor
 
 ![HPT-LA dashboard on Tableau Public](docs/img/dashboard.png)
 
+The **LA vs US** chart compares two different steps, and each bar says which. The LA bar is the share passing all four checks. The two US bars are the share with a valid `cms-hpt.txt`, as Gigasheet published it and adjusted to leave out hospitals it never checked. LA's share for that same step is 98%.
+
 Every chart is also a filter. Clicking Kaiser Permanente, for example, shows that all seven of its LA hospitals are graded Partial for the same reason:
 
 ![Dashboard filtered to Kaiser Permanente](docs/img/click-filter-kaiser.png)
