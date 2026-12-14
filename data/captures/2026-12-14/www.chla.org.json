@@ -1,0 +1,9 @@
+{
+ "host": "www.chla.org",
+ "path": "/cms-hpt.txt",
+ "status": null,
+ "observed": "blocked",
+ "note": "Cloudflare security-verification page served to the capture browser. Not worked through; graded indeterminate.",
+ "locations_total": 0,
+ "body": ""
+}

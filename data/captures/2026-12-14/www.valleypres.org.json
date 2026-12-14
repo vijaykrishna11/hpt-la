@@ -1,0 +1,9 @@
+{
+ "host": "www.valleypres.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "One record; MRF hosted on a vendor blob store. Contact fields removed.",
+ "locations_total": 1,
+ "body": "location-name: Valley Presbyterian Hospital\nsource-page-url: https://search.hospitalpriceindex.com/hpi2/machineReadable/ValleyPresbyterianHospital/7856\nmrf-url: https://sthpiprd.blob.core.windows.net/machine-readable-files/7856/951945832_valley-presbyterian-hospital_standardcharges.csv"
+}

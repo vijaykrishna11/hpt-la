@@ -1,0 +1,9 @@
+{
+ "host": "www.torrancememorial.org",
+ "path": "/cms-hpt.txt",
+ "status": 403,
+ "observed": "blocked",
+ "note": "Akamai 'Access Denied' page served to the capture browser; graded indeterminate.",
+ "locations_total": 0,
+ "body": ""
+}

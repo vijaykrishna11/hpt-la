@@ -1,0 +1,9 @@
+{
+ "host": "www.pihhealth.org",
+ "path": "/cms-hpt.txt",
+ "status": 403,
+ "observed": "blocked",
+ "note": "Akamai 'Access Denied' page served to the capture browser. This is the CDN refusing an automated client, not evidence about the file, so the hospitals are graded indeterminate.",
+ "locations_total": 0,
+ "body": ""
+}

@@ -1,0 +1,9 @@
+{
+ "host": "www.cedars-sinai.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "Contact fields removed.",
+ "locations_total": 2,
+ "body": "location-name: Cedars-Sinai Medical Center\nsource-page-url: https://cedars-sinai.org/price-transparency.html\nmrf-url: https://www.cedars-sinai.org/content/dam/cedars-sinai/billing-insurance/documents/951644600_CEDARS-SINAI-MEDICAL-CENTER_standardcharges.json\n\nlocation-name: Cedars-Sinai Marina Hospital\nsource-page-url: https://cedars-sinai.org/price-transparency.html\nmrf-url: https://www.cedars-sinai.org/content/dam/cedars-sinai/billing-insurance/documents/201645949_CEDARS-SINAI-MARINA-HOSPITAL_standardcharges.json"
+}

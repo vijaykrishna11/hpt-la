@@ -1,0 +1,9 @@
+{
+ "host": "www.pvhmc.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "One record; MRF file name does not follow the EIN naming. Contact fields removed.",
+ "locations_total": 1,
+ "body": "location-name: Pomona Valley Hospital Medical Center\nsource-page-url: https://www.pvhmc.org/patients-visitors/financial-and-insurance-information/machine-readable-file/\nmrf-url: https://custom.pvhmc.org/CostEstimator/downloadable/Machine-Readable-File.csv"
+}

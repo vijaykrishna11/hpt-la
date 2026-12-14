@@ -1,0 +1,9 @@
+{
+ "host": "dhs.lacounty.gov",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "Request to dhs.lacounty.gov/cms-hpt.txt redirected to lahs.lacounty.gov/cms-hpt.txt and was served there. File opens with three title lines without keys. Each MRF filename starts with a document-library ID before the EIN. Contact fields removed.",
+ "locations_total": 4,
+ "body": "location-name: Los Angeles General Medical Center\nsource-page-url: https://dhs.lacounty.gov/patient-information/get-coverage/hospital-price-transparency/\nmrf-url: https://file.lacounty.gov/SDSInter/dhs/1157354_956000927_LosAngelesGeneralMedicalCenter_standardcharges.csv\n\nlocation-name: Harbor-UCLA Medical Center\nsource-page-url: https://dhs.lacounty.gov/patient-information/get-coverage/hospital-price-transparency/\nmrf-url: https://file.lacounty.gov/SDSInter/dhs/1157353_956000927_Harbor-UCLAMedicalCenter_standardcharges.csv\n\nlocation-name: Olive View-UCLA Medical Center\nsource-page-url: https://dhs.lacounty.gov/patient-information/get-coverage/hospital-price-transparency/\nmrf-url: https://file.lacounty.gov/SDSInter/dhs/1157355_956000927_OliveView-UCLAMedicalCenter_standardcharges.csv\n\nlocation-name: Rancho Los Amigos National Rehabilitation Center\nsource-page-url: https://dhs.lacounty.gov/patient-information/get-coverage/hospital-price-transparency/\nmrf-url: https://file.lacounty.gov/SDSInter/dhs/1157356_956000927_RanchoLosAmigosNationalRehab.CenterCenter_standardcharges.csv"
+}

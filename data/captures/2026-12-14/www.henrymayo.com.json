@@ -1,0 +1,9 @@
+{
+ "host": "www.henrymayo.com",
+ "path": "/cms-hpt.txt",
+ "status": 403,
+ "observed": "blocked",
+ "note": "Akamai Access Denied page to the browser; graded indeterminate",
+ "locations_total": 0,
+ "body": ""
+}

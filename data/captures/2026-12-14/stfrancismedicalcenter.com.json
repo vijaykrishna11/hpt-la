@@ -1,0 +1,9 @@
+{
+ "host": "stfrancismedicalcenter.com",
+ "path": "/cms-hpt.txt",
+ "status": null,
+ "observed": "blocked",
+ "note": "bot verification interstitial (Prime Healthcare); not worked, graded indeterminate",
+ "locations_total": 0,
+ "body": ""
+}

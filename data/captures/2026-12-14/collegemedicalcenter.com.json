@@ -1,0 +1,9 @@
+{
+ "host": "collegemedicalcenter.com",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "Three campus records share one vendor export link (http, no file name or extension). Contact fields removed.",
+ "locations_total": 3,
+ "body": "location-name: College Medical Center\nsource-page-url: https://collegemedicalcenter.com/price-transparency/\nmrf-url: http://rca.elevatepfs.com/ptapp/api/cdm/export/oneclick?recno=c03ea0e53387f2e22f8262e5ee5ac871e45c53fb6ce9ca014b7159b7175da354\n\nlocation-name: College Medical Center Hawthorne Campus\nsource-page-url: https://collegemedicalcenter.com/price-transparency/\nmrf-url: http://rca.elevatepfs.com/ptapp/api/cdm/export/oneclick?recno=c03ea0e53387f2e22f8262e5ee5ac871e45c53fb6ce9ca014b7159b7175da354\n\nlocation-name: College Medical Center South Campus\nsource-page-url: https://collegemedicalcenter.com/price-transparency/\nmrf-url: http://rca.elevatepfs.com/ptapp/api/cdm/export/oneclick?recno=c03ea0e53387f2e22f8262e5ee5ac871e45c53fb6ce9ca014b7159b7175da354"
+}

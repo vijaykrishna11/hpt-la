@@ -1,0 +1,9 @@
+{
+ "host": "www.huntingtonhealth.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "Contact fields removed.",
+ "locations_total": 1,
+ "body": "location-name: Huntington Hospital\nsource-page-url: https://www.huntingtonhealth.org/price-transparency/\nmrf-url: https://media.huntingtonhealth.org/951644036_HUNTINGTON-HOSPITAL_standardcharges.csv"
+}

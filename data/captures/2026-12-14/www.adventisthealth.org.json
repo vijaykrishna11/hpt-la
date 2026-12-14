@@ -1,0 +1,9 @@
+{
+ "host": "www.adventisthealth.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "File lists 23 locations; the two LA County records present are kept. Adventist Health White Memorial Montebello is not listed. All MRF links are vendor Reports.aspx links with fileType=CSV in the query string. Contact fields removed.",
+ "locations_total": 23,
+ "body": "location-name: ADVENTIST HEALTH GLENDALE MEDICAL CENTER\nsource-page-url: https://www.adventisthealth.org/patients-and-visitors/price-transparency/\nmrf-url: https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx?dbName=dbGAMCGLENDALECA&type=CDMWithoutLabel&fileType=CSV\n\nlocation-name: ADVENTIST HEALTH WHITE MEMORIAL MEDICAL CENTER\nsource-page-url: https://www.adventisthealth.org/patients-and-visitors/price-transparency/\nmrf-url: https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx?dbName=dbAHWMLOSANGELESCA&type=CDMWithoutLabel&fileType=CSV"
+}

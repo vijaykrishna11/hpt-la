@@ -1,0 +1,9 @@
+{
+ "host": "www.keckmedicine.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "Contact fields removed. Three of four MRF links are vendor download.aspx links with no filename or extension.",
+ "locations_total": 4,
+ "body": "location-name: Keck Hospital of USC\nsource-page-url: https://HospitalPriceDisclosure.com/Default.aspx?ci=9pu5*_*S9I3IlIh8XJQHHcBw*-*\nmrf-url: https://hospitalpricedisclosure.com/download.aspx?pi=5fSixiuBb0ZpZwZgOthF7A*-*\n\nlocation-name: USC Norris Cancer Hospital\nsource-page-url: https://HospitalPriceDisclosure.com/Default.aspx?ci=9pu5*_*S9I3IlIh8XJQHHcBw*-*\nmrf-url: https://hospitalpricedisclosure.com/download.aspx?pi=ksKjyMbyRELl8UdC2a3rOg*-*\n\nlocation-name: USC Verdugo Hills Hospital\nsource-page-url: https://HospitalPriceDisclosure.com/Default.aspx?ci=9pu5*_*S9I3IlIh8XJQHHcBw*-*\nmrf-url: https://hospitalpricedisclosure.com/download.aspx?pi=h0rmgXMGiSXmDqPqnFmWhA*-*\n\nlocation-name: USC Arcadia Hospital\nsource-page-url: https://www.keckmedicine.org/usc-arcadia-hospital/patients-visitors/#hospital-price-transparency\nmrf-url: https://www.keckmedicine.org/wp-content/uploads/2026/08/951643336_usc-arcadia-hospital-_standardcharges.csv"
+}

@@ -1,0 +1,9 @@
+{
+ "host": "www.memorialcare.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "File lists 4 locations (2 in LA County, 2 in Orange County); all kept. Contact fields removed.",
+ "locations_total": 4,
+ "body": "location-name: MemorialCare Long Beach Medical Center\nsource-page-url: https://www.memorialcare.org/patients-visitors/patient-financial-tools-and-resources#MRF\nmrf-url: https://www.memorialcare.org/sites/default/files/_images/content/Patient-Financial-Services/953527031-1477596583_long-beach-memorial-medical-center_standardcharges.json\n\nlocation-name: MemorialCare Miller Children's & Women's Hospital\nsource-page-url: https://www.memorialcare.org/patients-visitors/patient-financial-tools-and-resources#MRF\nmrf-url: https://www.memorialcare.org/sites/default/files/_images/content/Patient-Financial-Services/953527031-1962442012_memorialcare-miller-children-_s-%26-women-_s-hospital-long-beach_standardcharges.json\n\nlocation-name: MemorialCare Saddleback Medical Center\nsource-page-url: https://www.memorialcare.org/patients-visitors/patient-financial-tools-and-resources#MRF\nmrf-url: https://www.memorialcare.org/sites/default/files/_images/content/Patient-Financial-Services/952585792_memorialcare-saddleback-medical-center_standardcharges.json\n\nlocation-name: MemorialCare Orange Coast Medical Center\nsource-page-url: https://www.memorialcare.org/patients-visitors/patient-financial-tools-and-resources#MRF\nmrf-url: https://www.memorialcare.org/sites/default/files/_images/content/Patient-Financial-Services/330687414_memorialcare-orange-coast-medical-center_standardcharges.json"
+}

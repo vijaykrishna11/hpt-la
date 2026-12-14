@@ -1,0 +1,9 @@
+{
+ "host": "www.commonspirit.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "Dignity Health hospitals. dignityhealth.org/cms-hpt.txt redirects to a CommonSpirit 404 page; dignityhealth.org now redirects to commonspirit.org, which serves the system file at its root. File lists about 75 locations across AZ, NV, CA, TX, TN, GA, KY, AR; the four LA County records are kept. MRF names use EIN-NPI_name_standardcharges. Contact fields removed.",
+ "locations_total": 75,
+ "body": "location-name: California Hospital Medical Center\nsource-page-url: https://www.commonspirit.org/patient-resources/dignity-health-socal-price-transparency\nmrf-url: https://www.commonspirit.org/content/dam/commonspiritorg/en/dhsoc/casc/finance/price-transparency/815009488-1114081056_dignity-community-care_standardcharges.json\n\nlocation-name: Glendale Memorial Hospital Health Center\nsource-page-url: https://www.commonspirit.org/patient-resources/dignity-health-socal-price-transparency\nmrf-url: https://www.commonspirit.org/content/dam/commonspiritorg/en/dhsoc/casc/finance/price-transparency/815009488-1477610640_dignity-community-care_standardcharges.json\n\nlocation-name: Northridge Hospital Medical Center\nsource-page-url: https://www.commonspirit.org/patient-resources/dignity-health-socal-price-transparency\nmrf-url: https://www.commonspirit.org/content/dam/commonspiritorg/en/dhsoc/casc/finance/price-transparency/815009488-1417089350_dignity-community-care_standardcharges.json\n\nlocation-name: St. Mary Medical Center\nsource-page-url: https://www.commonspirit.org/patient-resources/dignity-health-socal-price-transparency\nmrf-url: https://www.commonspirit.org/content/dam/commonspiritorg/en/dhsoc/casc/finance/price-transparency/941196203-1194840421_dignity-health_standardcharges.json"
+}

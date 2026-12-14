@@ -1,0 +1,614 @@
+captured: '2026-12-14'
+hospitals:
+- ccn: '050040'
+  name: LAC/OLIVE VIEW-UCLA MEDICAL CENTER
+  city: SYLMAR
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: dhs.lacounty.gov
+  verified: true
+  evidence: dhs.lacounty.gov/patient-information/get-coverage/hospital-price-transparency/
+- ccn: '050056'
+  name: ANTELOPE VALLEY HOSPITAL
+  city: LANCASTER
+  type: Acute Care Hospitals
+  ownership: Government - Hospital District or Authority
+  domain: www.avmc.org
+  verified: true
+  evidence: avmc.org/patients/billing-insurance-pricing
+- ccn: 050058
+  name: GLENDALE MEM HOSPITAL & HLTH CENTER
+  city: GLENDALE
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.commonspirit.org
+  verified: true
+  evidence: dignityhealth.org/price-transparency; dignityhealth.org/cms-hpt.txt redirects to commonspirit.org
+  location_name: Glendale Memorial Hospital
+- ccn: '050063'
+  name: HOLLYWOOD PRESBYTERIAN MEDICAL CENTER
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: www.hollywoodpresbyterian.com
+  verified: true
+  evidence: hollywoodpresbyterian.com/billing-and-financial-services/
+- ccn: 050078
+  name: PROVIDENCE LITTLE CO OF MARY MED CTR SAN PEDRO
+  city: SAN PEDRO
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.providence.org
+  verified: true
+  evidence: providence.org price transparency pages (search result on own domain)
+- ccn: 050091
+  name: COMMUNITY HOSPITAL OF HUNTINGTON PARK
+  city: HUNTINGTON PARK
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050103'
+  name: ADVENTIST HEALTH WHITE MEMORIAL
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Church
+  domain: www.adventisthealth.org
+  verified: true
+  evidence: adventisthealth.org price transparency page (search result on own domain)
+- ccn: '050104'
+  name: SAINT FRANCIS MEDICAL CENTER
+  city: LYNWOOD
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Church
+  domain: stfrancismedicalcenter.com
+  verified: true
+  evidence: stfrancismedicalcenter.com/patients-visitors/price-transparency/
+- ccn: '050112'
+  name: SANTA MONICA - UCLA MED CTR & ORTHOPAEDIC HOSPITAL
+  city: SANTA MONICA
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.uclahealth.org
+  verified: true
+  evidence: uclahealth.org/patient-resources/billing-insurance/price-transparency
+  location_name: UCLA Santa Monica
+- ccn: '050116'
+  name: NORTHRIDGE HOSPITAL MEDICAL CENTER
+  city: NORTHRIDGE
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.commonspirit.org
+  verified: true
+  evidence: dignityhealth.org/price-transparency; dignityhealth.org/cms-hpt.txt redirects to commonspirit.org
+- ccn: '050124'
+  name: USC VERDUGO HILLS HOSPITAL
+  city: GLENDALE
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.keckmedicine.org
+  verified: true
+  evidence: keckmedicine.org pricing page (search result on own domain)
+- ccn: '050126'
+  name: VALLEY PRESBYTERIAN HOSPITAL
+  city: VAN NUYS
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: www.valleypres.org
+  verified: true
+  evidence: valleypres.org/.../billing-payments-cost-of-care/hospital-charges
+- ccn: '050132'
+  name: SAN GABRIEL VALLEY MEDICAL CENTER
+  city: SAN GABRIEL
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: www.ahmchealth.com
+  verified: true
+  evidence: ahmchealth.com per-hospital Price_Transparency pages (listed in the system's own file)
+- ccn: '050135'
+  name: SOUTHERN CALIFORNIA HOSPITAL AT HOLLYWOOD
+  city: HOLLYWOOD
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050137'
+  name: KAISER FOUNDATION HOSPITAL - PANORAMA CITY
+  city: PANORAMA CITY
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: healthy.kaiserpermanente.org
+  verified: true
+  evidence: healthy.kaiserpermanente.org/southern-california/doctors-locations/hospital-standard-charges
+  location_name: Panorama Medical Center
+- ccn: 050138
+  name: KAISER FOUNDATION HOSPITAL - LOS ANGELES
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: healthy.kaiserpermanente.org
+  verified: true
+  evidence: healthy.kaiserpermanente.org/southern-california/doctors-locations/hospital-standard-charges
+  location_name: Los Angeles Sunset
+- ccn: 050139
+  name: KAISER FOUNDATION HOSPITAL - DOWNEY
+  city: DOWNEY
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: healthy.kaiserpermanente.org
+  verified: true
+  evidence: healthy.kaiserpermanente.org/southern-california/doctors-locations/hospital-standard-charges
+  location_name: Downey Medical Center
+- ccn: '050146'
+  name: CITY OF HOPE HELFORD CLINICAL RESEARCH HOSPITAL
+  city: DUARTE
+  type: Dedicated Cancer Care
+  ownership: Voluntary non-profit - Other
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: 050149
+  name: CALIFORNIA HOSPITAL MEDICAL CENTER LA
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: www.commonspirit.org
+  verified: true
+  evidence: dignityhealth.org/price-transparency; dignityhealth.org/cms-hpt.txt redirects to commonspirit.org
+- ccn: 050158
+  name: ENCINO HOSPITAL MEDICAL CENTER
+  city: ENCINO
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: 050169
+  name: PIH HEALTH HOSPITAL-WHITTIER
+  city: WHITTIER
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.pihhealth.org
+  verified: true
+  evidence: pihhealth.org price transparency page (search result on own domain)
+- ccn: 050191
+  name: ST MARY MEDICAL CENTER
+  city: LONG BEACH
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Church
+  domain: www.commonspirit.org
+  verified: true
+  evidence: dignityhealth.org/price-transparency; dignityhealth.org/cms-hpt.txt redirects to commonspirit.org
+- ccn: '050204'
+  name: PALMDALE REGIONAL MEDICAL CENTER
+  city: PALMDALE
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050231'
+  name: POMONA VALLEY HOSPITAL MEDICAL CENTER
+  city: POMONA
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.pvhmc.org
+  verified: true
+  evidence: pvhmc.org/patients-visitors/financial-questions/price-transparency
+- ccn: '050235'
+  name: PROVIDENCE SAINT JOSEPH MEDICAL CTR
+  city: BURBANK
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Church
+  domain: www.providence.org
+  verified: true
+  evidence: providence.org price transparency pages (search result on own domain)
+- ccn: 050238
+  name: USC ARCADIA HOSPITAL
+  city: ARCADIA
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.keckmedicine.org
+  verified: true
+  evidence: keckmedicine.org pricing page (search result on own domain)
+- ccn: 050239
+  name: GLENDALE ADVENTIST MEDICAL CENTER
+  city: GLENDALE
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.adventisthealth.org
+  verified: true
+  evidence: adventisthealth.org price transparency page (search result on own domain)
+- ccn: '050262'
+  name: RONALD REAGAN UCLA MEDICAL CENTER
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Government - State
+  domain: www.uclahealth.org
+  verified: true
+  evidence: uclahealth.org/patient-resources/billing-insurance/price-transparency
+- ccn: 050278
+  name: PROVIDENCE HOLY CROSS MEDICAL CENTER
+  city: MISSION HILLS
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Church
+  domain: www.providence.org
+  verified: true
+  evidence: providence.org price transparency pages (search result on own domain)
+- ccn: 050281
+  name: ALHAMBRA HOSPITAL MEDICAL CENTER
+  city: ALHAMBRA
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: 050290
+  name: SAINT JOHN'S HEALTH CENTER
+  city: SANTA MONICA
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.providence.org
+  verified: true
+  evidence: providence.org price transparency pages (search result on own domain)
+- ccn: '050350'
+  name: ADVENTIST HEALTH WHITE MEMORIAL MONTEBELLO
+  city: MONTEBELLO
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.adventisthealth.org
+  verified: true
+  evidence: adventisthealth.org price transparency page (search result on own domain)
+  location_name: Montebello
+- ccn: '050351'
+  name: TORRANCE MEMORIAL MEDICAL CENTER
+  city: TORRANCE
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: www.torrancememorial.org
+  verified: true
+  evidence: torrancememorial.org/patients-visitors/billing-insurance/price-transparency/
+- ccn: '050353'
+  name: PROVIDENCE LITTLE COMPANY OF MARY MED CTR TORRANCE
+  city: TORRANCE
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Church
+  domain: www.providence.org
+  verified: true
+  evidence: providence.org price transparency pages (search result on own domain)
+- ccn: '050373'
+  name: LOS ANGELES GENERAL MEDICAL CENTER
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Government - Local
+  domain: dhs.lacounty.gov
+  verified: true
+  evidence: dhs.lacounty.gov/patient-information/get-coverage/hospital-price-transparency/
+- ccn: '050376'
+  name: LAC/HARBOR-UCLA MED CENTER
+  city: TORRANCE
+  type: Acute Care Hospitals
+  ownership: Government - Local
+  domain: dhs.lacounty.gov
+  verified: true
+  evidence: dhs.lacounty.gov/patient-information/get-coverage/hospital-price-transparency/
+- ccn: 050378
+  name: PACIFICA HOSPITAL OF THE VALLEY
+  city: SUN VALLEY
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: 050382
+  name: EMANATE HEALTH INTER-COMMUNITY HOSPITAL
+  city: COVINA
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: 050393
+  name: PIH HEALTH DOWNEY HOSPITAL
+  city: DOWNEY
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.pihhealth.org
+  verified: true
+  evidence: pihhealth.org price transparency page (search result on own domain)
+- ccn: '050411'
+  name: KAISER FOUNDATION HOSPITAL - SOUTH BAY
+  city: HARBOR CITY
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: healthy.kaiserpermanente.org
+  verified: true
+  evidence: healthy.kaiserpermanente.org/southern-california/doctors-locations/hospital-standard-charges
+  location_name: South Bay Medical Center
+- ccn: 050438
+  name: HUNTINGTON HOSPITAL
+  city: PASADENA
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: www.huntingtonhealth.org
+  verified: true
+  evidence: huntingtonhealth.org price transparency page (search result on own domain)
+- ccn: 050468
+  name: MEMORIAL HOSPITAL OF GARDENA
+  city: GARDENA
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050471'
+  name: PIH HEALTH GOOD SAMARITAN HOSPITAL
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: www.pihhealth.org
+  verified: true
+  evidence: pihhealth.org price transparency page (search result on own domain)
+- ccn: 050481
+  name: UCLA WEST VALLEY MEDICAL CENTER
+  city: WEST HILLS
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: www.uclahealth.org
+  verified: true
+  evidence: uclahealth.org/patient-resources/billing-insurance/price-transparency
+- ccn: 050485
+  name: MEMORIALCARE LONG BEACH MEDICAL CENTER
+  city: LONG BEACH
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: www.memorialcare.org
+  verified: true
+  evidence: memorialcare.org/patients-visitors/patient-financial-tools-and-resources
+- ccn: '050561'
+  name: KAISER FOUNDATION HOSPITAL - WEST LA
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: healthy.kaiserpermanente.org
+  verified: true
+  evidence: healthy.kaiserpermanente.org/southern-california/doctors-locations/hospital-standard-charges
+  location_name: West Los Angeles
+- ccn: 050581
+  name: UCI HEALTH-LAKEWOOD
+  city: LAKEWOOD
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: 050588
+  name: SAN DIMAS COMMUNITY HOSPITAL
+  city: SAN DIMAS
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: 050597
+  name: EMANATE HEALTH FOOTHILL PRESBYTERIAN HOSPITAL
+  city: GLENDORA
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050624'
+  name: HENRY MAYO NEWHALL HOSPITAL
+  city: VALENCIA
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.henrymayo.com
+  verified: true
+  evidence: henrymayo.com/patients-visitors/billing-insurance-and-financial-assistance/cost-of-care
+- ccn: '050625'
+  name: CEDARS-SINAI MEDICAL CENTER
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: www.cedars-sinai.org
+  verified: true
+  evidence: cedars-sinai.org price transparency page (search result on own domain)
+- ccn: '050641'
+  name: EAST LOS ANGELES DOCTORS HOSPITAL
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050660'
+  name: USC KENNETH NORRIS JR CANCER HOSPITAL
+  city: LOS ANGELES
+  type: Dedicated Cancer Care
+  ownership: Voluntary non-profit - Other
+  domain: www.keckmedicine.org
+  verified: true
+  evidence: keckmedicine.org pricing page (search result on own domain)
+- ccn: '050663'
+  name: LOS ANGELES COMMUNITY HOSPITAL
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050677'
+  name: KAISER FOUNDATION HOSPITAL - WOODLAND HILLS
+  city: WOODLAND HILLS
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: healthy.kaiserpermanente.org
+  verified: true
+  evidence: healthy.kaiserpermanente.org/southern-california/doctors-locations/hospital-standard-charges
+  location_name: Woodland Hills
+- ccn: 050696
+  name: KECK HOSPITAL OF USC
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: www.keckmedicine.org
+  verified: true
+  evidence: keckmedicine.org pricing page (search result on own domain)
+- ccn: '050704'
+  name: MISSION COMMUNITY HOSPITAL
+  city: PANORAMA CITY
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050717'
+  name: LAC/RANCHO LOS AMIGOS NATIONAL REHABILITATION CTR
+  city: DOWNEY
+  type: Acute Care Hospitals
+  ownership: Government - Local
+  domain: dhs.lacounty.gov
+  verified: true
+  evidence: dhs.lacounty.gov/patient-information/get-coverage/hospital-price-transparency/
+- ccn: '050723'
+  name: KAISER FOUNDATION HOSPITAL - BALDWIN PARK
+  city: BALDWIN PARK
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Other
+  domain: healthy.kaiserpermanente.org
+  verified: true
+  evidence: healthy.kaiserpermanente.org/southern-california/doctors-locations/hospital-standard-charges
+  location_name: Baldwin Park
+- ccn: '050735'
+  name: WHITTIER HOSPITAL MEDICAL CENTER
+  city: WHITTIER
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: www.ahmchealth.com
+  verified: true
+  evidence: ahmchealth.com per-hospital Price_Transparency pages (listed in the system's own file)
+- ccn: '050736'
+  name: MONTEREY PARK HOSPITAL
+  city: MONTEREY PARK
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: www.ahmchealth.com
+  verified: true
+  evidence: ahmchealth.com per-hospital Price_Transparency pages (listed in the system's own file)
+- ccn: '050737'
+  name: GARFIELD MEDICAL CENTER
+  city: MONTEREY PARK
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: www.ahmchealth.com
+  verified: true
+  evidence: ahmchealth.com per-hospital Price_Transparency pages (listed in the system's own file)
+- ccn: 050738
+  name: GREATER EL MONTE COMMUNITY HOSPITAL
+  city: SOUTH EL MONTE
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.ahmchealth.com
+  verified: true
+  evidence: ahmchealth.com per-hospital Price_Transparency pages (listed in the system's own file)
+- ccn: 050739
+  name: CENTINELA HOSPITAL MEDICAL CENTER
+  city: INGLEWOOD
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: centinelamed.com
+  verified: true
+  evidence: centinelamed.com price transparency page (search result on own domain)
+- ccn: '050740'
+  name: CEDAR-SINAI MARINA DEL REY HOSPITAL
+  city: MARINA DEL REY
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: www.cedars-sinai.org
+  verified: true
+  evidence: cedars-sinai.org price transparency page (search result on own domain)
+  location_name: Cedars-Sinai Marina
+- ccn: '050755'
+  name: SHERMAN OAKS HOSPITAL
+  city: SHERMAN OAKS
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050761'
+  name: PROVIDENCE CEDARS SINAI TARZANA MEDICAL CENTER
+  city: TARZANA
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.providence.org
+  verified: true
+  evidence: providence.org price transparency pages (search result on own domain)
+- ccn: '050763'
+  name: L A DOWNTOWN MEDICAL CENTER
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050771'
+  name: COAST PLAZA HOSPITAL
+  city: NORWALK
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: null
+  verified: false
+  evidence: no search result on a domain the hospital clearly owns
+- ccn: '050776'
+  name: COLLEGE MEDICAL CENTER
+  city: LONG BEACH
+  type: Acute Care Hospitals
+  ownership: Proprietary
+  domain: collegemedicalcenter.com
+  verified: true
+  evidence: collegemedicalcenter.com patient billing notices (search results on own domain)
+- ccn: 050779
+  name: MARTIN LUTHER KING, JR. COMMUNITY HOSPITAL
+  city: LOS ANGELES
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.mlkch.org
+  verified: true
+  evidence: mlkch.org/node/5192 (Hospital Price Transparency)
+- ccn: 050782
+  name: CASA COLINA HOSPITAL
+  city: POMONA
+  type: Acute Care Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: www.casacolina.org
+  verified: true
+  evidence: casacolina.org/patients-families/hospital-charges
+- ccn: '051307'
+  name: CATALINA ISLAND MEDICAL CENTER
+  city: AVALON
+  type: Critical Access Hospitals
+  ownership: Voluntary non-profit - Private
+  domain: catalinaislandhealth.org
+  verified: true
+  evidence: catalinaislandhealth.org/directory/
+- ccn: '053302'
+  name: CHILDREN'S HOSP OF LOS ANGELES
+  city: LOS ANGELES
+  type: Childrens
+  ownership: Voluntary non-profit - Private
+  domain: www.chla.org
+  verified: true
+  evidence: chla.org price transparency page (search result on own domain)
+- ccn: 053309
+  name: MEMORIAL CARE MILLER CHILDREN'S & WOMEN'S HOSP LB
+  city: LONG BEACH
+  type: Childrens
+  ownership: Voluntary non-profit - Other
+  domain: www.memorialcare.org
+  verified: true
+  evidence: memorialcare.org/patients-visitors/patient-financial-tools-and-resources
+  location_name: Miller Children's & Women's

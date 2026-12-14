@@ -1,0 +1,9 @@
+{
+ "host": "catalinaislandhealth.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "One record; vendor Reports.aspx link with fileType=CSV. Contact fields removed.",
+ "locations_total": 1,
+ "body": "location-name: Catalina Island Health\nsource-page-url: https://apps.para-hcfs.com/PTT/FinalLinks/Catalina_V2.aspx\nmrf-url: https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx?dbName=dbCIMCAVALONCA&type=CDMWithoutLabel&fileType=CSV"
+}

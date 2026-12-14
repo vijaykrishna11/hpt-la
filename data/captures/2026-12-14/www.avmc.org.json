@@ -1,0 +1,9 @@
+{
+ "host": "www.avmc.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "avmc.org redirected to www.avmc.org. One record; MRF is a vendor API link with no file name or extension. Contact fields removed.",
+ "locations_total": 1,
+ "body": "location-name: Antelope Valley Medical Center\nsource-page-url: https://www.avmc.org/patients/billing-insurance-pricing/\nmrf-url: https://apim.services.craneware.com/api-pricing-transparency/api/public/f961a5b495c6b41f2fca90c83cc92dcf/charges/mrf"
+}

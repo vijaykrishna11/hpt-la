@@ -1,0 +1,9 @@
+{
+ "host": "www.casacolina.org",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "One record; MRF is a vendor Reports.aspx link with fileType=CSV in the query string. Contact fields removed.",
+ "locations_total": 1,
+ "body": "location-name: Casa Colina Hospital and Centers for Healthcare\nsource-page-url: https://apps.para-hcfs.com/PTT/FinalLinks/CasaColina.aspx\nmrf-url: https://apps.para-hcfs.com/PTT/FinalLinks/Reports.aspx?dbName=dbCCHPOMONACA&type=CDMWithoutLabel&fileType=CSV"
+}

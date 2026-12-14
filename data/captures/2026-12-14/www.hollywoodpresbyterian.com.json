@@ -1,0 +1,9 @@
+{
+ "host": "www.hollywoodpresbyterian.com",
+ "path": "/cms-hpt.txt",
+ "status": 200,
+ "observed": "plain text",
+ "note": "One record. Contact fields removed.",
+ "locations_total": 1,
+ "body": "location-name: Hollywood Presbyterian Medical Center\nsource-page-url: https://www.hollywoodpresbyterian.com/billing-and-financial-services/\nmrf-url: https://www.hollywoodpresbyterian.com/300284087_HOLLYWOOD-PRESBYTERIAN-MEDICAL-CENTER_STANDARDCHARGES.json"
+}
